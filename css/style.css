@@ -1,0 +1,127 @@
+@charset "utf-8";
+
+* {padding: 0; margin: 0;}
+ul {list-style: none;}
+a {text-decoration: inherit; color: inherit;}
+img {max-width: 100%;}
+html {background: #fff; color: #333;}
+
+/* style */
+#wrap {
+    width: 1000px; height: 650px;
+    display: flex;
+}
+#wrap header {
+    background: #18ad53;
+    width: 200px; height: 100%;
+}
+#wrap header > h1 {}
+#wrap header > h1 a {}
+#wrap header > h1 a img {}
+#wrap header .gnb {
+    width: 180px; margin: 0 auto;
+}
+#wrap header .gnb > li {}
+#wrap header .gnb > li > a {
+    width: 180px; height: 50px; color: #fff;
+    display: flex; justify-content: center; align-items: center;
+}
+#wrap header .gnb > li:hover .lnb {
+    height: 120px; background: #fff;
+}
+#wrap header .gnb > li .lnb {
+    height: 0; overflow: hidden;
+    transition: all 0.6s ease 0s;
+}
+#wrap header .gnb li:hover > a {
+    background: #000; color: #fff;
+}
+#wrap header .gnb > li .lnb li {}
+#wrap header .gnb > li .lnb li a {
+    width: 180px; height: 30px;
+    display: flex; justify-content: center; align-items: center;
+}
+
+.container {
+    width: 800px; height: 100%;
+}
+.container .slide_wrap {
+    width: 800px; height: 350px;
+}
+.container .slide_wrap .slide_wrapper {
+    width: 100%; height: 100%;
+    position: relative;
+}
+.container .slide_wrap .slide_wrapper .slide {
+    position: absolute; left: 0; top: 0;
+    width: 100%; height: 100%;
+    opacity: 0; transition: all 0.6s ease 0s;
+}
+.container .slide_wrap .slide_wrapper .slide.active {
+    opacity: 1;
+}
+.container .slide_wrap .slide_wrapper .slide img {}
+
+.contents {
+    display: flex;
+}
+.contents section {
+    flex: 1; width: 800px; height: 200px;
+}
+.contents section > h2 {}
+.contents section > .notice {}
+.contents section > .notice > li {
+    display: flex; justify-content: space-between;
+}
+.contents section > .notice > li a {}
+.contents section > .notice > li span {}
+.contents section > .gallery {
+    display: flex; justify-content: space-between;
+}
+.contents section > .gallery > li {}
+.contents section > .gallery > li a {}
+.contents section > .gallery > li a img {}
+.contents .direct {
+    background-image: url(../images/direct.jpg); background-size: cover;
+    display: flex; justify-content: center; align-items: center;
+}
+.contents .direct > a {
+    background: #18ad53; color: #fff;
+}
+
+footer {
+    display: flex; justify-content: space-between; align-items: center;
+    background: #000; color: #fff;
+    width: 800px; height: 100px;
+    padding: 0 30px; box-sizing: border-box;
+}
+footer .copy {}
+footer .box {}
+footer .box .sns {
+    display: flex; gap: 10px;
+}
+footer .box .sns li {}
+footer .box .sns li a {}
+footer .box .sns li a img {}
+
+.popup {
+    position: fixed; left: 30%; top: 30%;
+    width: 400px; height: 250px; padding: 30px;
+    background: #fff; border: 1px solid #000;
+    display: none;
+}
+.popup.active {
+    display: block;
+}
+.modal {
+    position: fixed; left: 0; top: 0;
+    width: 100%; height: 100%;
+    background: #000; opacity: 0.8;
+    display: none;
+}
+.modal.active {
+    display: block;
+}
+.popup > h2 {}
+.popup > p {}
+.popup > #close {}
